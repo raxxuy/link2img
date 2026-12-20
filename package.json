@@ -1,0 +1,25 @@
+{
+  "name": "@raxxuy/link2img",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fetches a URL and turns its response into an image.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raxxuy/link2img.git"
+  },
+  "type": "module",
+  "module": "index.ts",
+  "bin": {
+    "link2img": "index.ts"
+  },
+  "scripts": {
+    "typecheck": "bun check",
+    "lint": "biome check .",
+    "format": "biome check --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/bun": "latest"
+  }
+}
